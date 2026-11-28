@@ -8,17 +8,27 @@
     "build": "tsdown",
     "build-watch": "tsdown --watch",
     "serve": "live-server --watch=\"dist/main.js,index.html\"",
-    "dev": "concurrently 'pn build-watch' 'pn serve'"
+    "dev": "concurrently 'pn build-watch' 'pn serve'",
+    "play": "vite",
+    "typecheck": "vue-tsc"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
   "devDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "^4.7.1",
+    "@types/node": "^22.20.7",
+    "@vitejs/plugin-vue": "^6.0.11",
     "concurrently": "^10.0.5",
     "live-server": "^1.2.2",
     "tsdown": "^0.23.0",
-    "typescript": "^7.0.2"
+    "typescript": "^6.0.3",
+    "vite": "^8.4.0",
+    "vue": "^3.5.46",
+    "vue-tsc": "^3.3.14"
   },
   "dependencies": {
     "pixi.js": "^8.22.0"
