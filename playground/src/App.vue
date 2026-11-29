@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import ControlRow from "../../src/ControlRow.vue";
+import ControlRow from "./ControlRow.vue";
 </script>
 
 <template>
