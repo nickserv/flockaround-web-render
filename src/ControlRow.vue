@@ -1,21 +1,22 @@
 <script setup lang="ts">
-import type { VNode } from "vue";
+import { useId, type VNode } from "vue";
 
 defineProps<{
   label: string;
-  labelFor: string;
 }>();
 
 defineSlots<{
-  input(): VNode;
+  input(props: { id: string }): VNode[];
 }>();
+
+const inputId = useId();
 </script>
 
 <template>
   <div class="control-row">
     <div>
-      <label :for="labelFor">{{ label }}</label>
+      <label :for="inputId">{{ label }}</label>
     </div>
-    <div><slot name="input" /></div>
+    <div><slot name="input" :id="inputId" /></div>
   </div>
 </template>
