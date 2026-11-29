@@ -6,7 +6,7 @@ defineProps<{
 }>();
 
 defineSlots<{
-  input(props: { id: string }): VNode[];
+  default(props: { id: string }): VNode[];
 }>();
 
 const inputId = useId();
@@ -17,6 +17,6 @@ const inputId = useId();
     <div>
       <label :for="inputId">{{ label }}</label>
     </div>
-    <div><slot name="input" :id="inputId" /></div>
+    <div><slot :id="inputId" /></div>
   </div>
 </template>
