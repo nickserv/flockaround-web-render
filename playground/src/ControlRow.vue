@@ -1,5 +1,9 @@
+<script lang="ts">
+let nextControlRowId = 0;
+</script>
+
 <script setup lang="ts">
-import { useId, type VNode } from "vue";
+import { type VNode } from "vue";
 
 defineProps<{
   label: string;
@@ -9,7 +13,7 @@ defineSlots<{
   default(props: { id: string }): VNode[];
 }>();
 
-const inputId = useId();
+const inputId = `control-row-input-${nextControlRowId++}`;
 </script>
 
 <template>
